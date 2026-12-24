@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "setla-verification": {
+            "type": "http",
+            "url": "https://api.setla.ai/v1/mcp/discovery"
+        }
+    }
+}
