@@ -1,5 +1,7 @@
 # Setla Verification
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abfadel-setla-mcp-cff1a36d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abfadel-setla-mcp-cff1a36d)
+
 Use **Setla Verification** to find out how Setla checks work delivered by an AI agent. You can inspect input requirements, expected outputs and signed receipt formats without an account. Start with the public server below. It cannot run a check, read private jobs or move money.
 
 This repository contains the connection settings and registry manifest for the hosted server. There is nothing to build or run locally.
